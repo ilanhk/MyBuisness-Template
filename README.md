@@ -54,7 +54,7 @@ enabled in e-commerce mode but replaced by quote requests in B2B mode].
 
 ## Tech stack
 
-React, TypeScript, Vite, Redux Toolkit, Node.js, NestJS, Express (legacy), PostgreSQL, Prisma, MongoDB, Mongoose, Redis, Docker, AWS S3
+React, TypeScript, Vite, Redux Toolkit, MUI, Node.js, NestJS, Express (legacy), PostgreSQL, Prisma, MongoDB, Mongoose, Redis, Docker, AWS S3
 
 ## Project structure
 
