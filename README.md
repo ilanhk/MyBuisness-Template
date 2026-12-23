@@ -31,6 +31,7 @@ MyBusiness started as a MERN app. After studying system design, I'm redesigning 
 | **PostgreSQL** (via Prisma) | [user, companies, products, services orders, suppliers, jobs, ...] | Relational data that needs joins, constraints, and transactions |
 | **MongoDB** | [websiteStyles, companyInfo, analytics, logs ...] | Flexible, document-shaped data that differs between business types |
 | **Redis** | [sessions, caching, ...] | Fast, short-lived data |
+| **AWS S3** | Uploaded images | File storage, kept separate from the databases |
 
 The Express backend is being replaced by a NestJS backend organized into feature modules (controllers, services, dependency injection). The migration is meant to preserve existing API paths and response contracts, and the Express version stays in place until the new one reaches parity.
 
@@ -40,6 +41,7 @@ flowchart LR
     API --> PG[(PostgreSQL)]
     API --> MG[(MongoDB)]
     API --> RD[(Redis)]
+    API --> S3[(AWS S3)]
 ```
 
 ### How the modes work
@@ -52,7 +54,7 @@ enabled in e-commerce mode but replaced by quote requests in B2B mode].
 
 ## Tech stack
 
-React, TypeScript, Vite, Node.js, NestJS, Express (legacy), PostgreSQL, Prisma, MongoDB, Mongoose, Redis, Docker
+React, TypeScript, Vite, Node.js, NestJS, Express (legacy), PostgreSQL, Prisma, MongoDB, Mongoose, Redis, Docker, AWS S3
 
 ## Project structure
 
